@@ -36,47 +36,26 @@ The application demonstrates how AI, policy retrieval, workflow automation, and 
 
 ## 📸 Application Screenshots
 
-### 1. Service Overview – Four-Department Comparative Analysis
+### 1. Service Overview
+![Service Overview](./screenshots/01-service-overview.png)
 
-Displays an overall comparison of IT, Finance, HR, and Operations departments.
+### 2. Department Analysis
+![Department Analysis](./screenshots/02-department-analysis.png)
 
-![Service Overview](screenshots/01-service-overview.webp)
+### 3. Knowledge Copilot
+![Knowledge Copilot](./screenshots/03-knowledge-copilot.png)
 
-### 2. Department Performance Analysis
-
-Provides individual department metrics and performance breakdowns.
-
-![Department Analysis](screenshots/02-department-analysis.webp)
-
-### 3. AI Knowledge Copilot
-
-Allows users to ask organizational policy and service-related questions.
-
-![Knowledge Copilot](screenshots/03-knowledge-copilot.webp)
-
-### 4. Policy Evidence and Source References
-
-Displays retrieved policy information and supporting evidence.
-
-![Policy Evidence](screenshots/04-policy-evidence.webp)
+### 4. Policy Evidence
+![Policy Evidence](./screenshots/04-policy-evidence.png)
 
 ### 5. Request Workspace
+![Request Workspace](./screenshots/05-request-workspace.png)
 
-Allows users to submit validated service requests for review.
-
-![Request Workspace](screenshots/05-request-workspace.webp)
-
-### 6. Independent Approval Queue
-
-Enables authorized approvers to approve or reject requests with a decision rationale.
-
-![Approval Queue](screenshots/06-approval-queue.webp)
+### 6. Approval Queue
+![Approval Queue](./screenshots/06-approval-queue.png)
 
 ### 7. Decision History
-
-Displays approval decisions, request statuses, and service-case information.
-
-![Decision History](screenshots/07-decision-history.webp)
+![Decision History](./screenshots/07-decision-history.png)
 
 ## ⚙️ Installation and Setup
 
@@ -258,26 +237,3 @@ B.Tech – Computer Science and Engineering
 
 ⭐ If you find this project interesting, consider giving the repository a star!
 
-
-## 📸 Application Screenshots
-
-### 1. Service Overview
-![Service Overview](./screenshots/01-service-overview.png)
-
-### 2. Department Analysis
-![Department Analysis](./screenshots/02-department-analysis.png)
-
-### 3. Knowledge Copilot
-![Knowledge Copilot](./screenshots/03-knowledge-copilot.png)
-
-### 4. Policy Evidence
-![Policy Evidence](./screenshots/04-policy-evidence.png)
-
-### 5. Request Workspace
-![Request Workspace](./screenshots/05-request-workspace.png)
-
-### 6. Approval Queue
-![Approval Queue](./screenshots/06-approval-queue.png)
-
-### 7. Decision History
-![Decision History](./screenshots/07-decision-history.png)
