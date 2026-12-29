@@ -37,26 +37,25 @@ The application demonstrates how AI, policy retrieval, workflow automation, and 
 ## 📸 Application Screenshots
 
 ### 1. Service Overview
-![Service Overview](./screenshots/01-service-overview.png)
+![Service Overview](screenshots/01-service-overview.png)
 
 ### 2. Department Analysis
-![Department Analysis](./screenshots/02-department-analysis.png)
+![Department Analysis](screenshots/02-department-analysis.png)
 
 ### 3. Knowledge Copilot
-![Knowledge Copilot](./screenshots/03-knowledge-copilot.png)
+![Knowledge Copilot](screenshots/03-knowledge-copilot.png)
 
 ### 4. Policy Evidence
-![Policy Evidence](./screenshots/04-policy-evidence.png)
+![Policy Evidence](screenshots/04-policy-evidence.png)
 
 ### 5. Request Workspace
-![Request Workspace](./screenshots/05-request-workspace.png)
+![Request Workspace](screenshots/05-request-workspace.png)
 
 ### 6. Approval Queue
-![Approval Queue](./screenshots/06-approval-queue.png)
+![Approval Queue](screenshots/06-approval-queue.png)
 
 ### 7. Decision History
-![Decision History](./screenshots/07-decision-history.png)
-
+![Decision History](screenshots/07-decision-history.png)
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
