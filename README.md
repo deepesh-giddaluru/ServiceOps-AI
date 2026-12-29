@@ -34,28 +34,46 @@ The application demonstrates how AI, policy retrieval, workflow automation, and 
 | Knowledge Retrieval | Policy-based RAG |
 | Version Control | Git & GitHub |
 
+
 ## 📸 Application Screenshots
 
+Explore the major features of ServiceOps AI through the screenshots below.
+
 ### 1. Service Overview
+Four-department dashboard showing overall requests, approvals, rejections and service cases.
+
 ![Service Overview](screenshots/01-service-overview.png)
 
 ### 2. Department Analysis
+Individual department performance analysis for IT, Finance, HR and Operations.
+
 ![Department Analysis](screenshots/02-department-analysis.png)
 
 ### 3. Knowledge Copilot
+AI-powered knowledge assistant for retrieving authorized policy information.
+
 ![Knowledge Copilot](screenshots/03-knowledge-copilot.png)
 
 ### 4. Policy Evidence
+Displays relevant policy references and supporting evidence for user queries.
+
 ![Policy Evidence](screenshots/04-policy-evidence.png)
 
 ### 5. Request Workspace
+AI-assisted service request validation and submission for review.
+
 ![Request Workspace](screenshots/05-request-workspace.png)
 
 ### 6. Approval Queue
+Independent department approver interface for reviewing and approving or rejecting requests.
+
 ![Approval Queue](screenshots/06-approval-queue.png)
 
 ### 7. Decision History
+Tracks approval decisions, request statuses and service case creation.
+
 ![Decision History](screenshots/07-decision-history.png)
+
 ## ⚙️ Installation and Setup
 
 ### Prerequisites
