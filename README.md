@@ -1,73 +1,192 @@
-# ServiceOps AI – Intelligent Service Operations Management Platform
+# ServiceOps AI – Day 8 Integration Lab
 
-An AI-powered Service Operations Management Platform designed to streamline service requests, automate request triage, retrieve organizational policies, manage department-level approvals, and track service operations through an interactive dashboard.
+**AI-Powered Service Operations, Knowledge Retrieval & Department-Based Approval System**
 
-## Overview
+ServiceOps AI is a full-stack AI-assisted service operations prototype designed to streamline service request intake, retrieve authorized organizational policies, manage department-wise approvals, and track service cases.
 
-ServiceOps AI combines Artificial Intelligence, workflow automation, backend APIs, and data analytics to simplify enterprise service management.
+The application demonstrates how AI, policy retrieval, workflow automation, and independent approval mechanisms can work together in an enterprise-style environment.
 
-The application provides a centralized workspace where employees can submit requests, departments can manage approvals, and administrators can monitor operational performance.
+## 🚀 Project Highlights
 
-## Key Features
+- **Four-Department Management:** IT, Finance, HR, and Operations.
+- **AI Knowledge Copilot:** Retrieves authorized policy information and provides evidence-based answers.
+- **Intelligent Request Intake:** AI-assisted request analysis and validation.
+- **Independent Approval Workflow:** Separate requester and approver identities.
+- **Approval Management:** Approve or reject submitted requests with decision rationale.
+- **Department Comparison:** Compare requests, pending approvals, approved requests, rejected requests, and service cases.
+- **Department Performance Analysis:** View individual department metrics.
+- **Request Tracking:** Track request status and decision history.
+- **Service Case Management:** Create service cases following the approval workflow.
+- **SQLite Database:** Persistent storage for demonstration records.
+- **Demo Data:** Includes fictional identities and sample organizational records.
 
-### 1. AI-Powered Request Management
-- AI-assisted request triage.
-- Validated service request intake.
-- Intelligent request categorization.
-- Policy-based request assistance.
-
-### 2. Department Management
-Supports four departments:
-- Information Technology (IT)
-- Finance
-- Human Resources (HR)
-- Operations
-
-### 3. Approval Workflow
-- Department-specific request handling.
-- Requester and independent approver demo identities.
-- Pending request tracking.
-- Approval and rejection management.
-
-### 4. Analytics Dashboard
-- Pending requests overview.
-- Approved requests metrics.
-- Rejected requests metrics.
-- Service-case tracking.
-- Department-wide graphical comparison.
-- Individual department analysis.
-
-### 5. Knowledge and Policy Retrieval
-- Organizational policy retrieval.
-- Knowledge-assisted request handling.
-- Structured policy and asset data.
-
-### 6. Database Management
-- SQLite database integration.
-- Persistent application data.
-- Fictional demonstration data.
-- Service request and case tracking.
-
-## Technology Stack
+## 🛠️ Technology Stack
 
 | Component | Technology |
 |---|---|
 | Frontend | Streamlit |
-| Backend | FastAPI |
-| Programming Language | Python |
-| Database | SQLite |
-| Data Analysis | Pandas |
-| Data Visualization | Altair |
+| Backend | Python, FastAPI |
 | API Server | Uvicorn |
+| Data Processing | Pandas |
 | Data Validation | Pydantic |
+| HTTP Client | HTTPX |
+| Database | SQLite |
+| Knowledge Retrieval | Policy-based RAG |
 | Version Control | Git & GitHub |
 
-## Project Architecture
+## 📸 Application Screenshots
+
+### 1. Service Overview – Four-Department Comparative Analysis
+
+Displays an overall comparison of IT, Finance, HR, and Operations departments.
+
+![Service Overview](screenshots/01-service-overview.webp)
+
+### 2. Department Performance Analysis
+
+Provides individual department metrics and performance breakdowns.
+
+![Department Analysis](screenshots/02-department-analysis.webp)
+
+### 3. AI Knowledge Copilot
+
+Allows users to ask organizational policy and service-related questions.
+
+![Knowledge Copilot](screenshots/03-knowledge-copilot.webp)
+
+### 4. Policy Evidence and Source References
+
+Displays retrieved policy information and supporting evidence.
+
+![Policy Evidence](screenshots/04-policy-evidence.webp)
+
+### 5. Request Workspace
+
+Allows users to submit validated service requests for review.
+
+![Request Workspace](screenshots/05-request-workspace.webp)
+
+### 6. Independent Approval Queue
+
+Enables authorized approvers to approve or reject requests with a decision rationale.
+
+![Approval Queue](screenshots/06-approval-queue.webp)
+
+### 7. Decision History
+
+Displays approval decisions, request statuses, and service-case information.
+
+![Decision History](screenshots/07-decision-history.webp)
+
+## ⚙️ Installation and Setup
+
+### Prerequisites
+
+- Python 3.13
+- Visual Studio Code
+- Git
+- pip
+
+### Step 1: Clone the Repository
+
+```bash
+git clone https://github.com/deepesh-giddaluru/ServiceOps-AI.git
+```
+
+### Step 2: Navigate to the Project
+
+```bash
+cd ServiceOps-AI
+```
+
+### Step 3: Create a Virtual Environment
+
+```bash
+py -3.13 -m venv .venv
+```
+
+### Step 4: Activate the Virtual Environment
+
+**Windows PowerShell:**
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+### Step 5: Install Dependencies
+
+```bash
+python -m pip install -r requirements.txt
+```
+
+### Step 6: Start the Backend API
+
+Open Terminal 1:
+
+```bash
+python -m uvicorn backend.api:app --host 127.0.0.1 --port 8002
+```
+
+### Step 7: Start the Streamlit Application
+
+Open Terminal 2 in the same project folder and activate the same virtual environment.
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+```
+
+Run:
+
+```bash
+python -m streamlit run app.py
+```
+
+The Streamlit application will open in your browser.
+
+## 🏢 Departments
+
+The application supports four departments:
+
+1. IT
+2. Finance
+3. HR
+4. Operations
+
+Each department has its own requester and independent approver demonstration identities.
+
+## 🔄 Application Workflow
+
+1. User selects a demonstration identity.
+2. User accesses the Knowledge Copilot to retrieve authorized policy information.
+3. User submits a service request.
+4. The system validates the proposed request.
+5. The request enters the approval workflow.
+6. An independent approver reviews the request.
+7. The approver approves or rejects the request with a rationale.
+8. Approved requests can proceed to service-case creation.
+9. Request status and decision history are tracked.
+
+## 📊 Key Functional Modules
+
+| Module | Description |
+|---|---|
+| Service Overview | Overall dashboard and department comparison |
+| Knowledge Copilot | AI-assisted policy retrieval |
+| Request Workspace | Request creation and validation |
+| Approval Queue | Independent approval and rejection |
+| Request Tracking | Request status and decision history |
+| Department Analysis | Department-level performance metrics |
+
+## 📁 Project Structure
 
 ```text
 ServiceOps-AI/
 │
+├── .streamlit/
+│   └── config.toml
+│
 ├── backend/
+│   ├── __init__.py
 │   ├── adapters.py
 │   ├── agent.py
 │   ├── api.py
@@ -85,8 +204,7 @@ ServiceOps-AI/
 │   ├── __init__.py
 │   └── client.py
 │
-├── .streamlit/
-│   └── config.toml
+├── screenshots/
 │
 ├── app.py
 ├── requirements.txt
@@ -97,111 +215,45 @@ ServiceOps-AI/
 └── .gitignore
 ```
 
-## Installation and Setup
+## 🔐 Demo Data and Security Notice
 
-### Prerequisites
+This project is a local training and demonstration prototype.
 
-- Python 3.12
-- Git
-- Visual Studio Code
+- Uses fictional employee identities.
+- Uses sample organizational policies and requests.
+- Contains demonstration approval records.
+- Does not use real employee or organizational data.
+- Demonstration credentials are intended only for local testing.
 
-### Step 1: Clone the repository
+Do not add passwords, API keys, access tokens, or confidential information to the public repository.
 
-```bash
-git clone https://github.com/deepesh-giddaluru/ServiceOps-AI.git
-```
+## 🎯 Project Objectives
 
-```bash
-cd ServiceOps-AI
-```
+- Demonstrate practical AI integration in enterprise workflows.
+- Implement policy-based knowledge retrieval.
+- Build department-level request and approval management.
+- Demonstrate independent approval mechanisms.
+- Provide comparative operational analytics.
+- Integrate frontend and backend services using Python.
 
-### Step 2: Create a virtual environment
+## 👨‍💻 Developer
 
-```powershell
-py -3.12 -m venv .venv
-```
+**Deepesh Giddaluru**
 
-### Step 3: Activate the environment
+B.Tech – Computer Science and Engineering
 
-```powershell
-.\.venv\Scripts\Activate.ps1
-```
+**GitHub:** https://github.com/deepesh-giddaluru
 
-### Step 4: Install dependencies
+**LinkedIn:** https://www.linkedin.com/in/deepesh-giddaluru/
 
-```bash
-python -m pip install -r requirements.txt
-```
+## 📌 Project Information
 
-## Running the Application
+**Project:** ServiceOps AI  
+**Version:** 1.0  
+**Category:** AI + Full Stack Development  
+**Project Type:** Training / Demonstration Prototype  
+**Status:** Implemented – Local Demonstration
 
-The application uses two terminals.
+---
 
-### Terminal 1 – Start FastAPI Backend
-
-```bash
-python -m uvicorn backend.api:app --host 127.0.0.1 --port 8003
-```
-
-Backend URL:
-
-`http://127.0.0.1:8003`
-
-### Terminal 2 – Start Streamlit Frontend
-
-Activate the virtual environment in the second terminal and run:
-
-```powershell
-$env:FDE_API_URL="http://127.0.0.1:8003"
-```
-
-Start Streamlit:
-
-```bash
-python -m streamlit run app.py
-```
-
-Frontend URL:
-
-`http://localhost:8501`
-
-## Department Comparison
-
-ServiceOps AI supports operational comparisons across four departments:
-
-1. IT
-2. Finance
-3. HR
-4. Operations
-
-The dashboard provides department-level insights and request status metrics to support operational monitoring.
-
-## Future Enhancements
-
-- Advanced AI-powered knowledge assistant.
-- Role-based authentication enhancements.
-- Real-time operational notifications.
-- Cloud deployment.
-- Advanced analytics and reporting.
-- Enterprise integrations.
-
-## Project Information
-
-**Project Name:** ServiceOps AI
-
-**Project Type:** AI + Full Stack Application
-
-**Development Focus:** Intelligent Service Operations Management
-
-**Repository:** [ServiceOps-AI](https://github.com/deepesh-giddaluru/ServiceOps-AI)
-
-**Developer:** Giddaluru Venkata Deepesh
-
-## Disclaimer
-
-This project is a local training and demonstration prototype. Demo identities and fictional data are intended for development and evaluation purposes, not production use.
-
-## License
-
-No open-source license has been specified yet. All rights are reserved by the repository owner unless a license is added.
-
+⭐ If you find this project interesting, consider giving the repository a star!
