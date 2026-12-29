@@ -1,0 +1,6 @@
+[
+ {"id":"LT-1001","owner":"employee_it","department":"IT","model":"ThinkPad T14","compliance":"COMPLIANT","location":"Hyderabad"},
+ {"id":"LT-1002","owner":"employee_it","department":"IT","model":"Latitude 5440","compliance":"NONCOMPLIANT","location":"Hyderabad"},
+ {"id":"LT-2001","owner":"employee_fin","department":"FINANCE","model":"EliteBook 640","compliance":"COMPLIANT","location":"Bengaluru"},
+ {"id":"LT-3001","owner":"employee_hr","department":"HR","model":"ThinkPad T14","compliance":"COMPLIANT","location":"Pune"}
+]

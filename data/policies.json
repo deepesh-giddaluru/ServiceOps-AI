@@ -1,0 +1,142 @@
+[
+  {
+    "id": "IT-101",
+    "title": "Identity and access management",
+    "version": "3.2",
+    "audience": [
+      "ALL"
+    ],
+    "section": "3.1 VPN access",
+    "text": "Employees requesting production VPN access must provide a business justification and their device asset ID. The device must be managed and compliant. An independent IT approver must approve the request before a service desk case is created. Never share passwords or MFA codes."
+  },
+  {
+    "id": "IT-102",
+    "title": "Device compliance and endpoint support",
+    "version": "2.4",
+    "audience": [
+      "ALL"
+    ],
+    "section": "2.2 Managed devices",
+    "text": "Company-managed laptops must have disk encryption, endpoint protection and current security patches. A noncompliant or unknown device cannot receive production VPN access. Request an endpoint remediation case first. The IT helpdesk can review asset inventory."
+  },
+  {
+    "id": "IT-103",
+    "title": "Hardware lifecycle policy",
+    "version": "1.8",
+    "audience": [
+      "ALL"
+    ],
+    "section": "4.1 Replacement requests",
+    "text": "Request a hardware replacement when a managed device cannot meet business needs or has a confirmed fault. Include an asset ID, issue description and business justification. IT approval is required; creation of a support case does not purchase equipment."
+  },
+  {
+    "id": "IT-104",
+    "title": "Incident management handbook",
+    "version": "2.1",
+    "audience": [
+      "ALL"
+    ],
+    "section": "5.3 Priority and service targets",
+    "text": "P1 is urgent widespread service interruption, target response 1 hour. P2 is business-critical disruption affecting a team, target response 4 hours. P3 is ordinary individual service request, target response 24 hours. These are first-response targets, not guaranteed resolution times."
+  },
+  {
+    "id": "IT-105",
+    "title": "Software access policy",
+    "version": "2.0",
+    "audience": [
+      "ALL"
+    ],
+    "section": "3.4 New applications",
+    "text": "Software access requires a named approved application, business purpose and line-manager or IT approval. Create a service request for evaluation. The service desk does not automatically grant access."
+  },
+  {
+    "id": "IT-106",
+    "title": "Security incident response",
+    "version": "4.0",
+    "audience": [
+      "ALL"
+    ],
+    "section": "1.2 Suspected phishing",
+    "text": "Report suspected phishing or unexpected authentication prompts through the security service desk. Do not click unknown links or provide credentials. Include a safe description without passwords or tokens. An analyst reviews the case."
+  },
+  {
+    "id": "FIN-201",
+    "title": "Finance application access",
+    "version": "1.7",
+    "audience": [
+      "FINANCE"
+    ],
+    "section": "6.1 Finance approvals",
+    "text": "Finance employees requesting LedgerPro access must identify their cost centre and reporting purpose. The finance application owner approves before IT provisioning. This restricted policy applies only to Finance employees and authorized Finance approvers."
+  },
+  {
+    "id": "HR-301",
+    "title": "HR application support",
+    "version": "1.3",
+    "audience": [
+      "HR"
+    ],
+    "section": "2.5 HR portal",
+    "text": "HR employee records are restricted to authorized HR staff. Access reviews require a documented HR business purpose and application-owner approval. Do not attach employee records to support cases."
+  },
+  {
+    "id": "IT-107",
+    "title": "Change control and approvals",
+    "version": "2.6",
+    "audience": [
+      "ALL"
+    ],
+    "section": "4.2 Decision records",
+    "text": "A proposed action must show the exact target, requester, risk evidence and justification. Approval must be independent and recorded with timestamp. A rejected request cannot execute. Retries must reuse the original request identifier to avoid duplicate cases."
+  },
+  {
+    "id": "IT-108",
+    "title": "Network troubleshooting guide",
+    "version": "2.3",
+    "audience": [
+      "ALL"
+    ],
+    "section": "7.1 VPN connectivity",
+    "text": "For a VPN connection failure, verify the managed device compliance status, network connectivity and approved VPN entitlement. If the device is compliant but access is unavailable, request a VPN access review. Do not bypass authentication."
+  },
+  {
+    "id": "OPS-401",
+    "title": "Facilities maintenance requests",
+    "version": "1.0",
+    "audience": [
+      "OPERATIONS"
+    ],
+    "section": "2.1 Facility maintenance",
+    "text": "Operations employees may request facility maintenance for workplace issues such as electrical faults, plumbing, cleaning, heating or cooling, and building repairs. Include the affected location, issue description, business impact and urgency. An independent Operations approver must approve the request before a service case is created. Emergency hazards must also be reported through the organization's emergency procedure."
+  },
+  {
+    "id": "OPS-402",
+    "title": "Operational infrastructure support",
+    "version": "1.0",
+    "audience": [
+      "OPERATIONS"
+    ],
+    "section": "3.2 Infrastructure support",
+    "text": "Requests for operational infrastructure support must identify the affected service or location, describe the observed issue, and explain the business impact. Include relevant non-sensitive diagnostic details. Do not include passwords, access tokens or confidential customer data. An independent Operations approver must approve the request before a service case is created."
+  },
+  {
+    "id": "OPS-403",
+    "title": "Operations equipment requests",
+    "version": "1.0",
+    "audience": [
+      "OPERATIONS"
+    ],
+    "section": "4.1 Equipment requests",
+    "text": "Operations equipment requests must name the equipment, quantity if applicable, intended work purpose, delivery or work location, and business justification. Approval is required before a service case is created. A service case records the request for evaluation and does not itself authorize purchasing or guarantee equipment delivery."
+  },
+  {
+    "id": "OPS-404",
+    "title": "Operations incident management",
+    "version": "1.0",
+    "audience": [
+      "OPERATIONS"
+    ],
+    "section": "5.1 Operational incidents",
+    "text": "Report operational incidents with the affected process, site or service, start time if known, observed impact, and steps already taken. P1 is for urgent widespread operational interruption, P2 is for business-critical disruption affecting a team, and P3 is for ordinary individual requests. An independent Operations approver must review the request before a service case is created. For immediate safety risks, follow the organization's emergency response procedure."
+  }
+]
