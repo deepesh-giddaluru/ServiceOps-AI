@@ -205,25 +205,3 @@ This project is a local training and demonstration prototype. Demo identities an
 
 No open-source license has been specified yet. All rights are reserved by the repository owner unless a license is added.
 
-## Application Screenshots
-
-### 1. Service Overview
-![Service Overview](screenshots/01-service-overview.webp)
-
-### 2. Department Analysis
-![Department Analysis](screenshots/02-department-analysis.webp)
-
-### 3. Knowledge Copilot
-![Knowledge Copilot](screenshots/03-knowledge-copilot.webp)
-
-### 4. Policy Evidence
-![Policy Evidence](screenshots/04-policy-evidence.webp)
-
-### 5. Request Workspace
-![Request Workspace](screenshots/05-request-workspace.webp)
-
-### 6. Approval Queue
-![Approval Queue](screenshots/06-approval-queue.webp)
-
-### 7. Decision History
-![Decision History](screenshots/07-decision-history.webp)
